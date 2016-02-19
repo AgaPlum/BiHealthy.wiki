@@ -1,7 +1,7 @@
 Welcome to the BiHealthy wiki!
 
 ## **About the App**
-* Timeline
+* [Timeline](https://github.com/AgaPlum/BiHealthy/wiki/Timeline)
 * Specification
 
 ## **Weekly progress**
