@@ -2,5 +2,5 @@
 * Continue working on project.
 * Mentor review GitHub code.
 * Fixing bugs and cosmetic fixes on project.
-* Start tests on projects.
+* Start tests on project.
 * Videomeeting to discuss progress.
