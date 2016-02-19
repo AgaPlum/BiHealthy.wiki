@@ -63,26 +63,27 @@
 * Videomeeting to discuss progress
 
 Week 9 (April 11-17)
+* Continue working on project
+* Commit work on GitHub.
+* Created tasks on website.
+* Videomeeting to discuss progress
 
-Continue working on project
-Mentor review GitHub code.
-Videomeeting to discuss progress
+### Week 10 (April 18-24 )
+* Continue working on project
+* Commit work on GitHub.
+* Created tasks on website.
+* Mentor review GitHub code.
+* Start fixing bugs and cosmetic fixes on project.
+* Videomeeting to discuss progress
 
-Week 10 (April 18-24 )
-
-Continue working on project.
-Mentor review GitHub code.
-Start fixing bugs and cosmetic fixes on project.
-Videomeeting to discuss progress.
-
-Week 11 (April 25 - 1 May)
-
-Continue working on project.
-Mentor review GitHub code.
-Fixing bugs and cosmetic fixes on project.
-Start tests on project.
-Videomeeting to discuss progress.
-
+### Week 11 (April 25 - 1 May)
+* Continue working on project
+* Commit work on GitHub.
+* Created tasks on website.
+* Mentor review GitHub code.
+* Fixing bugs and cosmetic fixes on project.
+* Start tests on project.
+* Videomeeting to discuss progress
 
 ### Week 12 (May 2-8)
 * Perform final tests.
