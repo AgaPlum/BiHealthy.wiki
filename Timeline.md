@@ -2,17 +2,25 @@
 * Videomeeting and get to know each other
 * Create timeline.
 * Create GitHub repo.
+* Acquainted with Eclipse.
+* Learning basics of Java.
 * Create final project proposal.
- 
+* Watch tutorials.
+* Create basic programs.
+* Add project taks on website.
+
 ### Week 2 (February 22-28)
-* Learning basics od coding.
-* Create Hello World.
+* Advanced tutorials in Java.
 * Adding project tasks to website.
 * Commit an example exercise in repo.
+* Prepare enviroment for Android.
+* Watch tutorials coding in Android
+* Create Android project in Android Studio
 * Videomeeting to discuss progress.
+* Create specification of the project.
 
 ### Week 3 (February 29-March 6)
-* Advanced tutorials in chosen language.
+
 * Strart working on final project.
 * Commit work on GitHub.
 * Created tasks on website.
