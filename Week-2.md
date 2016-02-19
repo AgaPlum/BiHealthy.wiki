@@ -1,4 +1,4 @@
-# Week 2 (February 22-28)
+### Week 2 (February 22-28)
 * Videomeeting to discuss progress.
 * Advanced tutorials in Java.
 * Prepare enviroment for Android.
