@@ -26,19 +26,63 @@
 * Created tasks on website.
 * Videomeeting to discuss progress.
 
-### Week 4 - 6 (March 7-27)
-* Continue working on project.
-* Created tasks on website.
+### Week 4 (March 7-13)
+* Continue working on project
 * Commit work on GitHub.
-* Mentor review GitHub code.
+* Created tasks on website.
 * Videomeeting to discuss progress.
 
-### Week 7 - 11 (March 28 -May 1)
-* Continue working on project.
-* Continue creating tasks on website.
+### Week 5 (March 14-20)
+* Continue working on project
 * Commit work on GitHub.
 * Mentor review GitHub code.
+* Created tasks on website.
 * Videomeeting to discuss progress.
+
+### Week 6 (March 21-27)
+* Continue working on project
+* Commit work on GitHub.
+* Mentor review GitHub code.
+* Created tasks on website.
+* Videomeeting to discuss progress.
+
+### Week 7 (March 28 - 3 April)
+
+* Continue working on project
+* Start preparing demo version.
+* Commit work on GitHub.
+* Created tasks on website.
+* Videomeeting to discuss progress.
+
+### Week 8 (April 4 - 10)
+* Continue working on project
+* Ready demo version.
+* Commit work on GitHub.
+* Created tasks on website.
+* Mentor review GitHub code.
+* Videomeeting to discuss progress
+
+Week 9 (April 11-17)
+
+Continue working on project
+Mentor review GitHub code.
+Videomeeting to discuss progress
+
+Week 10 (April 18-24 )
+
+Continue working on project.
+Mentor review GitHub code.
+Start fixing bugs and cosmetic fixes on project.
+Videomeeting to discuss progress.
+
+Week 11 (April 25 - 1 May)
+
+Continue working on project.
+Mentor review GitHub code.
+Fixing bugs and cosmetic fixes on project.
+Start tests on project.
+Videomeeting to discuss progress.
+
 
 ### Week 12 (May 2-8)
 * Perform final tests.
