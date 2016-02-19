@@ -3,6 +3,7 @@ Welcome to the BiHealthy wiki!
 ## **About the App**
 * Timeline
 * Specification
+
 ## **Weekly progress**
 * Week 1
 * Week 2
