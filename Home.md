@@ -5,8 +5,8 @@ Welcome to the BiHealthy wiki!
 * Specification
 
 ## **Weekly progress**
-* Week 1
-* Week 2
+* [Week 1](https://github.com/AgaPlum/BiHealthy/wiki/Week-1)
+* [Week 2](https://github.com/AgaPlum/BiHealthy/wiki/Week-2)
 * Week 3
 * Week 4
 * Week 5
