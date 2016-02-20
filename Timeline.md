@@ -6,16 +6,13 @@
 * Learning basics of Java.
 * Create final project proposal.
 * Watch tutorials.
-* Create basic programs.
-* Add project taks on website.
 
 ### Week 2 (February 22-28)
+* Create basic programs.
 * Advanced tutorials in Java.
-* Adding project tasks to website.
+* Add project tasks to website.
 * Commit an example exercise in repo.
 * Prepare enviroment for Android.
-* Watch tutorials coding in Android
-* Create Android project in Android Studio
 * Videomeeting to discuss progress.
 * Create specification of the project.
 
